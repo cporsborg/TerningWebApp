@@ -1,0 +1,56 @@
+<html>
+<head>
+    <title>Terningkast - brug for en terning</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  	<link rel="icon" type="image" href="dice.jpg">
+</head>
+
+<body>
+  
+<audio id="myAudio">
+  <source src="kast.mp3" type="audio/mp3">
+  Your browser does not support the audio element.
+</audio>
+
+<div class="flex-container">
+<div class="flex-item-left">
+
+<br>
+<h1 style="color:white">Velkommen til Caspers terningkast</h1>
+   
+<h2 style="color:white">Tryk på terningen for at slå</h2>
+   
+<div class="pointer">
+  <p id="placeholder">
+	</p>
+</div>
+
+  <button id="button" onclick="function()">Roll the dice</button>
+  
+<!--<button id="button">Rul med terningen</button>*/-->
+
+<div class="text">  
+<p style="text-align:center;">_____________________</p>
+<p style="text-align:center;">Prøv mine andre apps ved at trykke nedenfor</p>
+<button style="text-align:center;" onclick="document.location='https://www.dato.cavil.dk/'"target="_blank">Datoberegneren</button>
+<br>
+<br>
+<button style="text-align:center;" onclick="document.location='https://www.counter.cavil.dk/'"target="_blank">Counter app</button>
+<br>
+<br>
+<button style="text-align:center;" onclick="document.location='https://www.gavepris.dk/'"target="_blank">Gaveprisberegneren</button>
+<br>
+<br>
+<button style="text-align:center;" onclick="document.location='https://www.cavil.dk/'"target="_blank">cavil.dk</button>
+</div>
+
+</div>
+</div>
+  
+<script src="terningfunktion.js"></script>
+
+</body>
+
+</html>
